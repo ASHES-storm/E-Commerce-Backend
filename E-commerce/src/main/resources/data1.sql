@@ -1,0 +1,10 @@
+INSERT INTO product (id, name, desc, brand, price, release_date, available, quantity) VALUES (1, 'Gaming Laptop', 'High-performance laptop for gamers.', 'Dell', 1500.00, '2023-01-15', TRUE, 50);
+INSERT INTO product (id, name, desc, brand, price, release_date, available, quantity) VALUES (2, 'Wireless Headphones', 'Noise-cancelling over-ear headphones.', 'Sony', 299.99, '2022-11-20', TRUE, 200);
+INSERT INTO product (id, name, desc, brand, price, release_date, available, quantity) VALUES (3, 'Smartphone X', 'Latest model with 5G connectivity.', 'Samsung', 899.50, '2023-03-10', TRUE, 150);
+INSERT INTO product (id, name, desc, brand, price, release_date, available, quantity) VALUES (4, 'Smart TV 4K', '55-inch Ultra HD Smart TV.', 'LG', 750.75, '2023-02-25', TRUE, 75);
+INSERT INTO product (id, name, desc, brand, price, release_date, available, quantity) VALUES (5, 'Fitness Tracker', 'Tracks steps, heart rate, and sleep.', 'Fitbit', 120.00, '2022-12-05', FALSE, 0);
+INSERT INTO product (id, name, desc, brand, price, release_date, available, quantity) VALUES (6, 'Bluetooth Speaker', 'Portable speaker with long battery life.', 'JBL', 85.00, '2023-04-01', TRUE, 300);
+INSERT INTO product (id, name, desc, brand, price, release_date, available, quantity) VALUES (7, 'Digital Camera', 'Professional mirrorless camera.', 'Canon', 1200.00, '2023-01-28', TRUE, 40);
+INSERT INTO product (id, name, desc, brand, price, release_date, available, quantity) VALUES (8, 'E-reader', 'Lightweight e-reader with glare-free screen.', 'Kindle', 110.00, '2022-09-15', TRUE, 90);
+INSERT INTO product (id, name, desc, brand, price, release_date, available, quantity) VALUES (9, 'Robot Vacuum', 'Automated vacuum cleaner for home.', 'iRobot', 350.50, '2023-03-20', TRUE, 65);
+INSERT INTO product (id, name, desc, brand, price, release_date, available, quantity) VALUES (10, 'External Hard Drive', '1TB portable hard drive.', 'Seagate', 65.00, '2023-02-01', TRUE, 250);
